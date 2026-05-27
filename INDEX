@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>School Time Table</title>
+</head>
+<body>
+
+  
+
+  
+
+ 
+  
+
+  <table border="1" cellpadding="8" cellspacing="0" width="100%">
+
+  <tr>
+    <th colspan="13"><h1 align="center">School Time Table</h1></th>
+  </tr>
+  <tr>
+    <th colspan="13" align="left">Name of the class:HTML Basics</th>
+  </tr>
+  <tr>
+    <td colspan="13" align="center">
+        <b>9.00AM - FIRST BELL</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <b>9.05 AM - SECOND BELL</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <b>9.05AM TO 9.15AM - PRAYER</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <b>9.15 - THIRD BELL</b>
+    </td>
+  </tr>
+    <tr align="center">
+      <td rowspan="2"><b>Days</b></td>
+      <td><b>9.15-9.45</b></td>
+      <td><b>9.45-10.30</b></td>
+      <td rowspan="7"><b>10 MIN<br>BREAK<br>10.30-10.40</b></td>
+      <td><b>10.40-11.25</b></td>
+      <td><b>11.25-12.10</b></td>
+      <td rowspan="7"><b>LUNCH<br>BREAK<br>12.10-01.00</b></td>
+      <td><b>1.00-1.40</b></td>
+      <td><b>1.40-2.20</b></td>
+      <td rowspan="7"><b>10 MIN<br>BREAK<br>2.20-2.30</b></td>
+      <td><b>2.30-3.10</b></td>
+      <td><b>3.10-3.45</b></td>
+    </tr>
+
+    <tr align="center">
+      <td><b>I PERIOD</b></td>
+      <td><b>II PERIOD</b></td>
+      <td><b>III PERIOD</b></td>
+      <td><b>IV PERIOD</b></td>
+      <td><b>V PERIOD</b></td>
+      <td><b>VI PERIOD</b></td>
+      <td><b>VII PERIOD</b></td>
+      <td><b>VIII PERIOD</b></td>
+    </tr>
+
+    <!-- Monday -->
+    <tr>
+      <td><b>Monday</b></td>
+      <td>English</td>
+      <td>HTML</td>
+      <td colspan="2" align="center">Maths</td>
+      <td>Physics</td>
+      <td>Chemistry</td>
+      <td>Social</td>
+      <td>P.T</td>
+    </tr>
+
+    <!-- Tuesday -->
+    <tr>
+      <td><b>Tuesday</b></td>
+      <td>English</td>
+      <td>English</td>
+      <td>Maths</td>
+      <td>Physics</td>
+      <td>Chemistry</td>
+      <td>Social</td>
+      <td>P.T</td>
+      <td>P.T</td>
+    </tr>
+
+    <!-- Wednesday -->
+    <tr>
+      <td><b>Wednesday</b></td>
+      <td>English</td>
+      <td>Tamil</td>
+      <td>English</td>
+      <td>Physics</td>
+      <td>Chemistry</td>
+      <td>Social</td>
+      <td>P.T</td>
+      <td>P.T</td>
+    </tr>
+
+    <!-- Thursday -->
+    <tr>
+      <td><b>Thursday</b></td>
+      <td>English</td>
+      <td rowspan="2">Tamil</td>
+    
+      <td>Maths</td>
+      <td>English</td>
+      
+      <td colspan="2" align="center">Social</td>
+     
+      <td>P.T</td>
+      <td>P.T</td>
+    </tr>
+
+    <!-- Friday -->
+    <tr>
+      <td><b>Friday</b></td>
+      <td>English</td>
+      <td>Tamil</td>
+      <td>Maths</td>
+      <td>Physics</td>
+      <td>English</td>
+      <td>Social</td>
+      <td>P.T</td>
+    </tr>
+
+  </table>
+
+</body>
+</html>
